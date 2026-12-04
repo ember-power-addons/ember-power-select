@@ -39,3 +39,4 @@ minimumReleaseAgeExclude:
   - sass-embedded-win32-x64@1.108.0
   - sass-embedded@1.108.0
   - sass@1.108.0
+  - '@embroider/core@4.6.11'
