@@ -14,7 +14,7 @@ export default <template>
 
   {{#if (and @searchEnabled (eq @searchFieldPosition "before-options"))}}
     <div id="custom-before-options-search-field">
-      {{! template-lint-disable require-input-label }}
+      {{! eslint-disable ember/template-require-input-label }}
       <input type="search" value />
     </div>
   {{/if}}

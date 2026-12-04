@@ -76,7 +76,7 @@ export default class PowerSelectOptions<
   IsMultiple extends boolean = false,
 > extends Component<PowerSelectOptionsSignature<T, TExtra, IsMultiple>> {
   <template>
-    {{! template-lint-disable require-context-role }}
+    {{! eslint-disable ember/template-require-context-role }}
     <ul {{this.setupHandlers}} ...attributes>
       {{#if @select.loading}}
         {{#if @loadingMessage}}

@@ -201,9 +201,8 @@ export default class PowerSelectInput<
 
   <template>
     <div class="ember-power-select-input">
-      {{! template-lint-disable require-input-label }}
-      {{! template-lint-disable no-positive-tabindex }}
-      {{! template-lint-disable require-aria-activedescendant-tabindex }}
+      {{! eslint-disable ember/template-no-positive-tabindex }}
+      {{! eslint-disable ember/template-require-aria-activedescendant-tabindex }}
       <input
         type="search"
         autocomplete="off"

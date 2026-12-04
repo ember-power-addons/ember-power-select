@@ -22,7 +22,7 @@ export async function selectChoose(
   valueOrSelector: string,
   optionIndex?: number,
 ) {
-  let trigger: HTMLElement | null = null;
+  let trigger: HTMLElement | null;
   let target: HTMLElement | undefined;
   if (cssPathOrTrigger instanceof HTMLElement) {
     if (cssPathOrTrigger.classList.contains('ember-power-select-trigger')) {
@@ -202,7 +202,7 @@ export async function clearSelected(
  * @returns {Array} returns all the elements present in the dropdown
  * */
 export async function getDropdownItems(cssPathOrTrigger: string | HTMLElement) {
-  let trigger: HTMLElement | null = null;
+  let trigger: HTMLElement | null;
 
   if (cssPathOrTrigger instanceof HTMLElement) {
     if (cssPathOrTrigger.classList.contains('ember-power-select-trigger')) {

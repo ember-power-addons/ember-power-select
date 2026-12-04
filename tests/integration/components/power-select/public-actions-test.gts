@@ -705,7 +705,7 @@ module(
       await render<NumbersContext<true>>(
         <template>
           <HostWrapper>
-            {{! template-lint-disable require-input-label no-autofocus-attribute }}
+            {{! eslint-disable ember/template-require-input-label, ember/template-no-autofocus-attribute }}
             <input type="text" autofocus />
             <PowerSelect
               @multiple={{true}}

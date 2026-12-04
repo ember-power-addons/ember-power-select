@@ -88,6 +88,10 @@ export default [
       // package names.
       addon.dependencies(),
 
+      // Expands `import.meta.glob` at build time: RFC 939 lets addons use it in
+      // their source, but not in what they publish.
+      addon.importMetaGlob(),
+
       // This babel config should *not* apply presets or compile away ES modules.
       // It exists only to provide development niceties for you, like automatic
       // template colocation.
