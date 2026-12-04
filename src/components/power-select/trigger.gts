@@ -146,19 +146,14 @@ export default class PowerSelectTrigger<
 
   <template>
     {{#if @select.multiple}}
-      {{! template-lint-disable no-invalid-interactive }}
-      {{! template-lint-disable no-unsupported-role-attributes }}
-      {{! template-lint-disable require-aria-activedescendant-tabindex }}
+
       <ul
         id="ember-power-select-multiple-options-{{@select.uniqueId}}"
-        aria-activedescendant={{if
-          (and @select.isOpen (not @searchEnabled))
-          @ariaActiveDescendant
-        }}
         class="ember-power-select-multiple-options"
         {{this.openChange @select.isOpen}}
         {{on "click" this.chooseOption}}
         ...attributes
+        tabindex="0"
       >
         {{#if this.selectedMultiple.length}}
           {{#each this.selectedMultiple as |opt idx|}}
@@ -170,7 +165,7 @@ export default class PowerSelectTrigger<
                 }}"
             >
               {{#unless @select.disabled}}
-                {{! template-lint-disable no-pointer-down-event-binding }}
+                {{! eslint-disable ember/template-no-pointer-down-event-binding }}
                 <span
                   role="button"
                   aria-label="remove element"
@@ -300,7 +295,7 @@ export default class PowerSelectTrigger<
           />
         {{/if}}
         {{#if (and @allowClear (not @select.disabled))}}
-          {{! template-lint-disable no-pointer-down-event-binding }}
+          {{! eslint-disable ember/template-no-pointer-down-event-binding }}
           <span
             class="ember-power-select-clear-btn"
             role="button"

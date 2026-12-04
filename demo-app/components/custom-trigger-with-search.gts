@@ -7,7 +7,7 @@ export default class CustomTriggerWithSearch extends Component<
   PowerSelectTriggerSignature<string>
 > {
   <template>
-    {{! template-lint-disable require-input-label }}
+    {{! eslint-disable ember/template-require-input-label }}
     <input
       type="search"
       tabindex="0"

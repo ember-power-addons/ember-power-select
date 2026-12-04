@@ -1264,7 +1264,7 @@ export default class PowerSelect<
   triggerTypingTask = task({ restartable: true }, async (e: KeyboardEvent) => {
     // In general, a user doing this interaction means to have a different result.
     let searchStartOffset = 1;
-    let repeatingChar = this._repeatingChar;
+    let repeatingChar: string;
     let term;
 
     // Check if user intends to cycle through results. _repeatingChar can only be the first character.
@@ -1363,7 +1363,7 @@ export default class PowerSelect<
         (concat "ember-power-select-options-" dropdown.uniqueId)
         as |publicAPI listboxId|
       }}
-        {{! template-lint-disable no-positive-tabindex }}
+        {{! eslint-disable ember/template-no-positive-tabindex }}
         <dropdown.Trigger
           @eventType={{or @eventType "mousedown"}}
           {{this.updateOptions @options}}

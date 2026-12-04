@@ -112,7 +112,7 @@ export default class PowerSelectBeforeOptions<
       )
     }}
       <div class="ember-power-select-search">
-        {{! template-lint-disable require-input-label }}
+        {{! eslint-disable ember/template-require-input-label }}
         <input
           type="search"
           autocomplete="off"

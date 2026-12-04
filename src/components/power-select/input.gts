@@ -201,9 +201,7 @@ export default class PowerSelectInput<
 
   <template>
     <div class="ember-power-select-input">
-      {{! template-lint-disable require-input-label }}
-      {{! template-lint-disable no-positive-tabindex }}
-      {{! template-lint-disable require-aria-activedescendant-tabindex }}
+
       <input
         type="search"
         autocomplete="off"
@@ -228,7 +226,7 @@ export default class PowerSelectInput<
         aria-labelledby={{@ariaLabelledBy}}
         aria-describedby={{@ariaDescribedBy}}
         disabled={{@select.disabled}}
-        tabindex={{@tabindex}}
+        tabindex="0"
         form="power-select-fake-form"
         id="ember-power-select-trigger-input-{{@select.uniqueId}}"
         {{on "input" this.handleInput}}

@@ -8,7 +8,7 @@ export default class CustomPlaceholder<
   <template>
     <div class="ember-power-select-placeholder">
       This is a very
-      {{! template-lint-disable no-inline-styles }}
+      {{! eslint-disable ember/template-no-inline-styles }}
       <span style="font-weight:bold">
         bold
       </span>
