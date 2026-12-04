@@ -146,14 +146,19 @@ export default class PowerSelectTrigger<
 
   <template>
     {{#if @select.multiple}}
-
+      {{! eslint-disable ember/template-no-invalid-interactive }}
+      {{! eslint-disable ember/template-no-unsupported-role-attributes }}
+      {{! eslint-disable ember/template-require-aria-activedescendant-tabindex }}
       <ul
         id="ember-power-select-multiple-options-{{@select.uniqueId}}"
+        aria-activedescendant={{if
+          (and @select.isOpen (not @searchEnabled))
+          @ariaActiveDescendant
+        }}
         class="ember-power-select-multiple-options"
         {{this.openChange @select.isOpen}}
         {{on "click" this.chooseOption}}
         ...attributes
-        tabindex="0"
       >
         {{#if this.selectedMultiple.length}}
           {{#each this.selectedMultiple as |opt idx|}}

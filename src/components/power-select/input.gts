@@ -201,7 +201,8 @@ export default class PowerSelectInput<
 
   <template>
     <div class="ember-power-select-input">
-
+      {{! eslint-disable ember/template-no-positive-tabindex }}
+      {{! eslint-disable ember/template-require-aria-activedescendant-tabindex }}
       <input
         type="search"
         autocomplete="off"
@@ -226,7 +227,7 @@ export default class PowerSelectInput<
         aria-labelledby={{@ariaLabelledBy}}
         aria-describedby={{@ariaDescribedBy}}
         disabled={{@select.disabled}}
-        tabindex="0"
+        tabindex={{@tabindex}}
         form="power-select-fake-form"
         id="ember-power-select-trigger-input-{{@select.uniqueId}}"
         {{on "input" this.handleInput}}
