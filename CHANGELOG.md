@@ -1,5 +1,16 @@
 # Changelog
 
+## Release (2026-12-04)
+
+* ember-power-select 9.0.7 (patch)
+
+#### :house: Internal
+* `ember-power-select`
+  * [#2148](https://github.com/ember-power-addons/ember-power-select/pull/2148) Update dependencies ([@mkszepp](https://github.com/mkszepp))
+
+#### Committers: 1
+- Markus Sanin ([@mkszepp](https://github.com/mkszepp))
+
 ## Release (2026-11-12)
 
 * ember-power-select 9.0.6 (patch)
