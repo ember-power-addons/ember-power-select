@@ -112,7 +112,7 @@
     "ember-source": "^7.4.2",
     "ember-strict-application-resolver": "^0.1.1",
     "ember-truth-helpers": "^5.0.0",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-ember": "^13.11.10",
     "eslint-plugin-import-x": "^4.18.1",
