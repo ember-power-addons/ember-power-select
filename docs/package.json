@@ -57,7 +57,7 @@
     "@embroider/macros": "^1.21.4",
     "@embroider/router": "^3.0.6",
     "@embroider/vite": "^1.8.3",
-    "@eslint/js": "^9.39.5",
+    "@eslint/js": "^10.0.1",
     "@glimmer/component": "^2.2.1",
     "@glint/ember-tsc": "^1.14.4",
     "@glint/template": "^1.11.1",
