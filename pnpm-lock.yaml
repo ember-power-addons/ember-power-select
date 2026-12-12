@@ -370,8 +370,8 @@ importers:
         specifier: ^7.29.13
         version: 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
       '@babel/plugin-transform-runtime':
-        specifier: ^7.29.7
-        version: 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(supports-color@11.0.0)
+        specifier: ^8.1.6
+        version: 8.1.6(@babel/core@7.29.17(supports-color@11.0.0))
       '@babel/plugin-transform-typescript':
         specifier: ^7.29.9
         version: 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(supports-color@11.0.0)
@@ -1109,6 +1109,12 @@ packages:
     engines: {node: '>=6.9.0'}
     peerDependencies:
       '@babel/core': ^7.0.0-0
+
+  '@babel/plugin-transform-runtime@8.1.6':
+    resolution: {integrity: sha512-59d4BvM0QdajdMQNbENFgjLrT34aEnWkkuOnkpgCT4fKecKTcZo8UQRcsgFZhRPPUY7X6G8ZV4K/vZaa0zjbjA==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+    peerDependencies:
+      '@babel/core': ^8.0.0
 
   '@babel/plugin-transform-shorthand-properties@7.29.17':
     resolution: {integrity: sha512-Ip4Jg7tcuIj6fS1vHZPW5EWKqoAaojBKXhN+nkIVWP3jZROJj2w4CkgCTgR3YGLLYfoD6HBhE6RESr3DxeZimw==}
@@ -8183,6 +8189,12 @@ snapshots:
       semver: 6.3.2
     transitivePeerDependencies:
       - supports-color
+
+  '@babel/plugin-transform-runtime@8.1.6(@babel/core@7.29.17(supports-color@11.0.0))':
+    dependencies:
+      '@babel/core': 7.29.17(supports-color@11.0.0)
+      '@babel/helper-module-imports': 8.1.5
+      '@babel/helper-plugin-utils': 8.1.5(@babel/core@7.29.17(supports-color@11.0.0))
 
   '@babel/plugin-transform-shorthand-properties@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))':
     dependencies:
