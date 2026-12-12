@@ -129,7 +129,7 @@
     "rollup-plugin-sass": "^1.15.3",
     "rsvp": "^4.8.5",
     "sass": "^1.108.2",
-    "sass-embedded": "^1.108.2",
+    "sass-embedded": "^1.109.0",
     "testem": "^3.21.5",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.74.0",
