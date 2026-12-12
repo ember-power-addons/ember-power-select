@@ -79,7 +79,7 @@
     "ember-page-title": "^9.1.0",
     "ember-power-select": "workspace:*",
     "ember-qunit": "^9.2.1",
-    "ember-resolver": "^13.2.0",
+    "ember-resolver": "^13.3.0",
     "ember-source": "~7.4.0",
     "ember-source-channel-url": "^3.0.0",
     "ember-template-lint": "^7.9.4",
