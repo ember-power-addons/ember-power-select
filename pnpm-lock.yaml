@@ -202,7 +202,7 @@ importers:
         version: 5.0.0
     devDependencies:
       '@babel/core':
-        specifier: ^8.1.3
+        specifier: ^8.1.5
         version: 8.1.5
       '@babel/eslint-parser':
         specifier: ^8.1.2
@@ -364,17 +364,17 @@ importers:
   docs:
     devDependencies:
       '@babel/core':
-        specifier: ^7.29.13
-        version: 7.29.17(supports-color@11.0.0)
+        specifier: ^8.1.5
+        version: 8.1.5
       '@babel/eslint-parser':
         specifier: ^7.29.13
-        version: 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
+        version: 7.29.17(@babel/core@8.1.5)(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
       '@babel/plugin-transform-runtime':
         specifier: ^7.29.7
-        version: 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(supports-color@11.0.0)
+        version: 7.29.17(@babel/core@8.1.5)(supports-color@11.0.0)
       '@babel/plugin-transform-typescript':
         specifier: ^7.29.9
-        version: 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(supports-color@11.0.0)
+        version: 7.29.17(@babel/core@8.1.5)(supports-color@11.0.0)
       '@babel/runtime':
         specifier: ^8.1.5
         version: 8.1.5
@@ -386,7 +386,7 @@ importers:
         version: 3.0.0(@types/node@26.6.11)(supports-color@11.0.0)
       '@ember/test-helpers':
         specifier: ^5.8.1
-        version: 5.8.1(@babel/core@7.29.17(supports-color@11.0.0))
+        version: 5.8.1(@babel/core@8.1.5)
       '@ember/test-waiters':
         specifier: ^4.1.2
         version: 4.1.2
@@ -404,13 +404,13 @@ importers:
         version: 0.1.3
       '@embroider/macros':
         specifier: ^1.21.4
-        version: 1.21.4(@babel/core@7.29.17(supports-color@11.0.0))(@glint/template@1.11.1)(supports-color@11.0.0)
+        version: 1.21.4(@babel/core@8.1.5)(@glint/template@1.11.1)(supports-color@11.0.0)
       '@embroider/router':
         specifier: ^3.0.6
         version: 3.0.6(@embroider/core@4.6.11(@glint/template@1.11.1)(supports-color@11.0.0))
       '@embroider/vite':
         specifier: ^1.8.3
-        version: 1.8.3(@babel/core@7.29.17(supports-color@11.0.0))(@embroider/core@4.6.11(@glint/template@1.11.1)(supports-color@11.0.0))(@glint/template@1.11.1)(supports-color@11.0.0)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
+        version: 1.8.3(@babel/core@8.1.5)(@embroider/core@4.6.11(@glint/template@1.11.1)(supports-color@11.0.0))(@glint/template@1.11.1)(supports-color@11.0.0)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
       '@eslint/js':
         specifier: ^9.39.5
         version: 9.39.5
@@ -428,7 +428,7 @@ importers:
         version: 2.7.17(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@11.0.0))(supports-color@11.0.0)
       '@rollup/plugin-babel':
         specifier: ^7.2.0
-        version: 7.2.0(@babel/core@7.29.17(supports-color@11.0.0))(rollup@4.69.3)(supports-color@11.0.0)
+        version: 7.2.0(@babel/core@8.1.5)(rollup@4.69.3)(supports-color@11.0.0)
       '@types/qunit':
         specifier: ^2.19.14
         version: 2.19.14
@@ -443,31 +443,31 @@ importers:
         version: 10.1.0
       decorator-transforms:
         specifier: ^2.4.0
-        version: 2.4.0(@babel/core@7.29.17(supports-color@11.0.0))
+        version: 2.4.0(@babel/core@8.1.5)
       ember-basic-dropdown:
         specifier: ^9.1.0
-        version: 9.1.0(@babel/core@7.29.17(supports-color@11.0.0))(@ember/test-helpers@5.8.1(@babel/core@7.29.17(supports-color@11.0.0)))(@embroider/macros@1.21.4(@babel/core@7.29.17(supports-color@11.0.0))(@glint/template@1.11.1)(supports-color@11.0.0))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(supports-color@11.0.0)
+        version: 9.1.0(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@embroider/macros@1.21.4(@babel/core@8.1.5)(@glint/template@1.11.1)(supports-color@11.0.0))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(supports-color@11.0.0)
       ember-cli:
         specifier: ~7.4.0
-        version: 7.4.0(@babel/core@7.29.17(supports-color@11.0.0))(@types/node@26.6.11)(debug@4.4.3(supports-color@11.0.0))(ejs@3.1.10)(handlebars@4.7.10)(supports-color@11.0.0)(underscore@1.13.8)
+        version: 7.4.0(@babel/core@8.1.5)(@types/node@26.6.11)(debug@4.4.3(supports-color@11.0.0))(ejs@3.1.10)(handlebars@4.7.10)(supports-color@11.0.0)(underscore@1.13.8)
       ember-cli-babel:
         specifier: ^8.3.2
-        version: 8.3.2(@babel/core@7.29.17(supports-color@11.0.0))(supports-color@11.0.0)
+        version: 8.3.2(@babel/core@8.1.5)(supports-color@11.0.0)
       ember-cli-deprecation-workflow:
         specifier: ^4.0.1
-        version: 4.0.1(@babel/core@7.29.17(supports-color@11.0.0))
+        version: 4.0.1(@babel/core@8.1.5)
       ember-concurrency:
         specifier: ^5.3.0
-        version: 5.3.0(@babel/core@7.29.17(supports-color@11.0.0))(@glint/template@1.11.1)
+        version: 5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1)
       ember-inflector:
         specifier: ^7.0.2
-        version: 7.0.2(@babel/core@7.29.17(supports-color@11.0.0))
+        version: 7.0.2(@babel/core@8.1.5)
       ember-load-initializers:
         specifier: ^3.0.1
         version: 3.0.1(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@11.0.0))
       ember-modifier:
         specifier: ^4.3.0
-        version: 4.3.0(@babel/core@7.29.17(supports-color@11.0.0))
+        version: 4.3.0(@babel/core@8.1.5)
       ember-page-title:
         specifier: ^9.1.0
         version: 9.1.0
@@ -476,7 +476,7 @@ importers:
         version: link:..
       ember-qunit:
         specifier: ^9.2.1
-        version: 9.2.1(@ember/test-helpers@5.8.1(@babel/core@7.29.17(supports-color@11.0.0)))(qunit@3.0.0)
+        version: 9.2.1(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(qunit@3.0.0)
       ember-resolver:
         specifier: ^13.2.0
         version: 13.2.0
@@ -500,7 +500,7 @@ importers:
         version: 10.1.9(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
       eslint-plugin-ember:
         specifier: ^13.11.10
-        version: 13.11.10(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3)
+        version: 13.11.10(@babel/eslint-parser@7.29.17(@babel/core@8.1.5)(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3)
       eslint-plugin-n:
         specifier: ^18.6.0
         version: 18.6.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3)
@@ -512,7 +512,7 @@ importers:
         version: 17.15.0
       memory-scroll:
         specifier: ^2.0.1
-        version: 2.0.1(@babel/core@7.29.17(supports-color@11.0.0))
+        version: 2.0.1(@babel/core@8.1.5)
       prettier:
         specifier: ^3.10.2
         version: 3.10.2
@@ -542,7 +542,7 @@ importers:
         version: 40.0.0(stylelint@17.16.0(supports-color@11.0.0)(typescript@6.0.3))
       testem:
         specifier: ^3.21.5
-        version: 3.21.5(@babel/core@7.29.17(supports-color@11.0.0))(ejs@3.1.10)(handlebars@4.7.10)(supports-color@11.0.0)(underscore@1.13.8)
+        version: 3.21.5(@babel/core@8.1.5)(ejs@3.1.10)(handlebars@4.7.10)(supports-color@11.0.0)(underscore@1.13.8)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -7127,9 +7127,9 @@ snapshots:
       obug: 3.0.0
       verkit: 0.5.0
 
-  '@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))':
+  '@babel/eslint-parser@7.29.17(@babel/core@8.1.5)(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))':
     dependencies:
-      '@babel/core': 7.29.17(supports-color@11.0.0)
+      '@babel/core': 8.1.5
       '@nicolo-ribaudo/eslint-scope-5-internals': 5.1.1-v1
       eslint: 9.39.5(jiti@2.7.0)(supports-color@11.0.0)
       eslint-visitor-keys: 2.1.0
@@ -7314,10 +7314,6 @@ snapshots:
       '@babel/types': 8.1.5
 
   '@babel/helper-plugin-utils@7.29.17': {}
-
-  '@babel/helper-plugin-utils@8.1.5(@babel/core@7.29.17(supports-color@11.0.0))':
-    dependencies:
-      '@babel/core': 7.29.17(supports-color@11.0.0)
 
   '@babel/helper-plugin-utils@8.1.5(@babel/core@8.1.5)':
     dependencies:
@@ -8671,16 +8667,6 @@ snapshots:
       - '@types/node'
       - supports-color
 
-  '@ember/test-helpers@5.8.1(@babel/core@7.29.17(supports-color@11.0.0))':
-    dependencies:
-      '@ember/test-waiters': 4.1.2
-      '@embroider/addon-shim': 1.11.0
-      '@simple-dom/interface': 1.4.0
-      decorator-transforms: 2.4.0(@babel/core@7.29.17(supports-color@11.0.0))
-      dom-element-descriptors: 0.5.1
-    transitivePeerDependencies:
-      - '@babel/core'
-
   '@ember/test-helpers@5.8.1(@babel/core@8.1.5)':
     dependencies:
       '@ember/test-waiters': 4.1.2
@@ -8875,32 +8861,6 @@ snapshots:
       typescript-memoize: 1.1.1
     transitivePeerDependencies:
       - supports-color
-
-  '@embroider/vite@1.8.3(@babel/core@7.29.17(supports-color@11.0.0))(@embroider/core@4.6.11(@glint/template@1.11.1)(supports-color@11.0.0))(@glint/template@1.11.1)(supports-color@11.0.0)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))':
-    dependencies:
-      '@embroider/core': 4.6.11(@glint/template@1.11.1)(supports-color@11.0.0)
-      '@embroider/macros': 1.21.4(@babel/core@7.29.17(supports-color@11.0.0))(@glint/template@1.11.1)(supports-color@11.0.0)
-      '@embroider/reverse-exports': 0.2.0
-      assert-never: 1.4.0
-      browserslist: 4.29.6
-      browserslist-to-esbuild: 2.1.1(browserslist@4.29.6)
-      chalk: 5.6.2
-      content-tag: 4.3.0
-      debug: 4.4.3(supports-color@11.0.0)
-      fast-glob: 3.3.3
-      fs-extra: 10.1.0
-      jsdom: 25.0.1(supports-color@11.0.0)
-      send: 1.2.1(supports-color@11.0.0)
-      terser: 5.51.4
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1)
-    optionalDependencies:
-      '@babel/core': 7.29.17(supports-color@11.0.0)
-    transitivePeerDependencies:
-      - '@glint/template'
-      - bufferutil
-      - canvas
-      - supports-color
-      - utf-8-validate
 
   '@embroider/vite@1.8.3(@babel/core@8.1.5)(@embroider/core@4.6.11(@glint/template@1.11.1)(supports-color@11.0.0))(@glint/template@1.11.1)(supports-color@11.0.0)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))':
     dependencies:
@@ -9674,17 +9634,6 @@ snapshots:
     optional: true
 
   '@rolldown/pluginutils@1.1.1': {}
-
-  '@rollup/plugin-babel@7.2.0(@babel/core@7.29.17(supports-color@11.0.0))(rollup@4.69.3)(supports-color@11.0.0)':
-    dependencies:
-      '@babel/core': 7.29.17(supports-color@11.0.0)
-      '@babel/helper-module-imports': 7.29.17(supports-color@11.0.0)
-      '@rollup/pluginutils': 5.6.0(rollup@4.69.3)
-      workerpool: 9.3.4
-    optionalDependencies:
-      rollup: 4.69.3
-    transitivePeerDependencies:
-      - supports-color
 
   '@rollup/plugin-babel@7.2.0(@babel/core@8.1.5)(rollup@4.69.3)(supports-color@11.0.0)':
     dependencies:
@@ -11091,15 +11040,6 @@ snapshots:
       ora: 3.4.0
       through2: 3.0.2
 
-  consolidate@1.0.4(@babel/core@7.29.17(supports-color@11.0.0))(ejs@3.1.10)(handlebars@4.7.10)(lodash@4.18.1)(mustache@4.2.0)(underscore@1.13.8):
-    optionalDependencies:
-      '@babel/core': 7.29.17(supports-color@11.0.0)
-      ejs: 3.1.10
-      handlebars: 4.7.10
-      lodash: 4.18.1
-      mustache: 4.2.0
-      underscore: 1.13.8
-
   consolidate@1.0.4(@babel/core@8.1.5)(ejs@3.1.10)(handlebars@4.7.10)(lodash@4.18.1)(mustache@4.2.0)(underscore@1.13.8):
     optionalDependencies:
       '@babel/core': 8.1.5
@@ -11198,24 +11138,12 @@ snapshots:
 
   decimal.js@10.6.0: {}
 
-  decorator-transforms@1.2.1(@babel/core@7.29.17(supports-color@11.0.0)):
-    dependencies:
-      '@babel/plugin-syntax-decorators': 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))
-      babel-import-util: 2.1.1
-    transitivePeerDependencies:
-      - '@babel/core'
-
   decorator-transforms@1.2.1(@babel/core@8.1.5):
     dependencies:
       '@babel/plugin-syntax-decorators': 7.29.17(@babel/core@8.1.5)
       babel-import-util: 2.1.1
     transitivePeerDependencies:
       - '@babel/core'
-
-  decorator-transforms@2.4.0(@babel/core@7.29.17(supports-color@11.0.0)):
-    dependencies:
-      '@babel/core': 7.29.17(supports-color@11.0.0)
-      babel-import-util: 3.0.1
 
   decorator-transforms@2.4.0(@babel/core@8.1.5):
     dependencies:
@@ -11300,22 +11228,6 @@ snapshots:
       jake: 10.9.4
 
   electron-to-chromium@1.5.497: {}
-
-  ember-basic-dropdown@9.1.0(@babel/core@7.29.17(supports-color@11.0.0))(@ember/test-helpers@5.8.1(@babel/core@7.29.17(supports-color@11.0.0)))(@embroider/macros@1.21.4(@babel/core@7.29.17(supports-color@11.0.0))(@glint/template@1.11.1)(supports-color@11.0.0))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(supports-color@11.0.0):
-    dependencies:
-      '@ember/test-helpers': 5.8.1(@babel/core@7.29.17(supports-color@11.0.0))
-      '@embroider/addon-shim': 1.11.0
-      '@embroider/macros': 1.21.4(@babel/core@7.29.17(supports-color@11.0.0))(@glint/template@1.11.1)(supports-color@11.0.0)
-      '@glimmer/component': 2.2.1
-      decorator-transforms: 2.4.0(@babel/core@7.29.17(supports-color@11.0.0))
-      ember-element-helper: 1.0.0(@babel/core@7.29.17(supports-color@11.0.0))(@glint/template@1.11.1)(supports-color@11.0.0)
-      ember-modifier: 4.3.0(@babel/core@7.29.17(supports-color@11.0.0))
-      ember-style-modifier: 4.7.0(@babel/core@7.29.17(supports-color@11.0.0))
-      ember-truth-helpers: 5.0.0
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
 
   ember-basic-dropdown@9.1.0(@babel/core@8.1.5)(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(@embroider/macros@1.21.4(@babel/core@8.1.5)(@glint/template@1.11.1)(supports-color@11.0.0))(@glimmer/component@2.2.1)(@glint/template@1.11.1)(supports-color@11.0.0):
     dependencies:
@@ -11403,10 +11315,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ember-cli-deprecation-workflow@4.0.1(@babel/core@7.29.17(supports-color@11.0.0)):
+  ember-cli-deprecation-workflow@4.0.1(@babel/core@8.1.5):
     dependencies:
       '@embroider/addon-shim': 1.11.0
-      decorator-transforms: 2.4.0(@babel/core@7.29.17(supports-color@11.0.0))
+      decorator-transforms: 2.4.0(@babel/core@8.1.5)
     transitivePeerDependencies:
       - '@babel/core'
 
@@ -11446,7 +11358,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ember-cli@7.4.0(@babel/core@7.29.17(supports-color@11.0.0))(@types/node@26.6.11)(debug@4.4.3(supports-color@11.0.0))(ejs@3.1.10)(handlebars@4.7.10)(supports-color@11.0.0)(underscore@1.13.8):
+  ember-cli@7.4.0(@babel/core@8.1.5)(@types/node@26.6.11)(debug@4.4.3(supports-color@11.0.0))(ejs@3.1.10)(handlebars@4.7.10)(supports-color@11.0.0)(underscore@1.13.8):
     dependencies:
       '@ember-tooling/blueprint-blueprint': 0.3.0
       '@ember-tooling/blueprint-model': 0.7.1(supports-color@11.0.0)
@@ -11526,7 +11438,7 @@ snapshots:
       silent-error: 1.1.1(supports-color@11.0.0)
       sort-package-json: 3.7.1
       symlink-or-copy: 1.3.1
-      testem: 3.21.5(@babel/core@7.29.17(supports-color@11.0.0))(ejs@3.1.10)(handlebars@4.7.10)(supports-color@11.0.0)(underscore@1.13.8)
+      testem: 3.21.5(@babel/core@8.1.5)(ejs@3.1.10)(handlebars@4.7.10)(supports-color@11.0.0)(underscore@1.13.8)
       tiny-lr: 2.0.0(supports-color@11.0.0)
       tree-sync: 2.1.0(supports-color@11.0.0)
       walk-sync: 4.0.2
@@ -11586,18 +11498,6 @@ snapshots:
       - walrus
       - whiskers
 
-  ember-concurrency@5.3.0(@babel/core@7.29.17(supports-color@11.0.0))(@glint/template@1.11.1):
-    dependencies:
-      '@babel/helper-module-imports': 8.1.5
-      '@babel/helper-plugin-utils': 8.1.5(@babel/core@7.29.17(supports-color@11.0.0))
-      '@babel/types': 8.1.5
-      '@embroider/addon-shim': 1.11.0
-      decorator-transforms: 1.2.1(@babel/core@7.29.17(supports-color@11.0.0))
-    optionalDependencies:
-      '@glint/template': 1.11.1
-    transitivePeerDependencies:
-      - '@babel/core'
-
   ember-concurrency@5.3.0(@babel/core@8.1.5)(@glint/template@1.11.1):
     dependencies:
       '@babel/helper-module-imports': 8.1.5
@@ -11610,16 +11510,6 @@ snapshots:
     transitivePeerDependencies:
       - '@babel/core'
 
-  ember-element-helper@1.0.0(@babel/core@7.29.17(supports-color@11.0.0))(@glint/template@1.11.1)(supports-color@11.0.0):
-    dependencies:
-      '@embroider/addon-shim': 1.11.0
-      '@embroider/macros': 1.21.4(@babel/core@7.29.17(supports-color@11.0.0))(@glint/template@1.11.1)(supports-color@11.0.0)
-      decorator-transforms: 2.4.0(@babel/core@7.29.17(supports-color@11.0.0))
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
-
   ember-element-helper@1.0.0(@babel/core@8.1.5)(@glint/template@1.11.1)(supports-color@11.0.0):
     dependencies:
       '@embroider/addon-shim': 1.11.0
@@ -11630,7 +11520,7 @@ snapshots:
       - '@glint/template'
       - supports-color
 
-  ember-eslint-parser@0.16.1(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(typescript@6.0.3):
+  ember-eslint-parser@0.16.1(@babel/eslint-parser@7.29.17(@babel/core@8.1.5)(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(typescript@6.0.3):
     dependencies:
       '@glimmer/syntax': 0.97.0
       '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@6.0.3)
@@ -11641,7 +11531,7 @@ snapshots:
       mathml-tag-names: 4.0.0
       svg-tags: 1.0.0
     optionalDependencies:
-      '@babel/eslint-parser': 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
+      '@babel/eslint-parser': 7.29.17(@babel/core@8.1.5)(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
       '@typescript-eslint/parser': 8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
     transitivePeerDependencies:
       - typescript
@@ -11669,23 +11559,16 @@ snapshots:
       content-tag: 4.3.0
       oxc-parser: 0.130.0
 
-  ember-inflector@7.0.2(@babel/core@7.29.17(supports-color@11.0.0)):
+  ember-inflector@7.0.2(@babel/core@8.1.5):
     dependencies:
       '@embroider/addon-shim': 1.11.0
-      decorator-transforms: 2.4.0(@babel/core@7.29.17(supports-color@11.0.0))
+      decorator-transforms: 2.4.0(@babel/core@8.1.5)
     transitivePeerDependencies:
       - '@babel/core'
 
   ember-load-initializers@3.0.1(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@11.0.0)):
     dependencies:
       ember-source: 7.4.2(@glimmer/component@2.2.1)(supports-color@11.0.0)
-
-  ember-modifier@4.3.0(@babel/core@7.29.17(supports-color@11.0.0)):
-    dependencies:
-      '@embroider/addon-shim': 1.11.0
-      decorator-transforms: 2.4.0(@babel/core@7.29.17(supports-color@11.0.0))
-    transitivePeerDependencies:
-      - '@babel/core'
 
   ember-modifier@4.3.0(@babel/core@8.1.5):
     dependencies:
@@ -11698,13 +11581,6 @@ snapshots:
     dependencies:
       '@embroider/addon-shim': 1.11.0
       '@simple-dom/document': 1.4.0
-
-  ember-qunit@9.2.1(@ember/test-helpers@5.8.1(@babel/core@7.29.17(supports-color@11.0.0)))(qunit@3.0.0):
-    dependencies:
-      '@ember/test-helpers': 5.8.1(@babel/core@7.29.17(supports-color@11.0.0))
-      '@embroider/addon-shim': 1.11.0
-      qunit: 3.0.0
-      qunit-theme-ember: 1.0.0
 
   ember-qunit@9.2.1(@ember/test-helpers@5.8.1(@babel/core@8.1.5))(qunit@3.0.0):
     dependencies:
@@ -11762,15 +11638,6 @@ snapshots:
     dependencies:
       '@embroider/addon-shim': 1.11.0
       decorator-transforms: 2.4.0(@babel/core@8.1.5)
-    transitivePeerDependencies:
-      - '@babel/core'
-
-  ember-style-modifier@4.7.0(@babel/core@7.29.17(supports-color@11.0.0)):
-    dependencies:
-      '@embroider/addon-shim': 1.11.0
-      csstype: 3.2.4
-      decorator-transforms: 2.4.0(@babel/core@7.29.17(supports-color@11.0.0))
-      ember-modifier: 4.3.0(@babel/core@7.29.17(supports-color@11.0.0))
     transitivePeerDependencies:
       - '@babel/core'
 
@@ -11899,14 +11766,14 @@ snapshots:
     optionalDependencies:
       unrs-resolver: 1.13.0
 
-  eslint-plugin-ember@13.11.10(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3):
+  eslint-plugin-ember@13.11.10(@babel/eslint-parser@7.29.17(@babel/core@8.1.5)(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3):
     dependencies:
       '@ember-data/rfc395-data': 0.0.4
       aria-query: 5.3.2
       axobject-query: 4.1.0
       css-tree: 3.2.1
       editorconfig: 3.0.2
-      ember-eslint-parser: 0.16.1(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(typescript@6.0.3)
+      ember-eslint-parser: 0.16.1(@babel/eslint-parser@7.29.17(@babel/core@8.1.5)(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(typescript@6.0.3)
       ember-rfc176-data: 0.3.18
       eslint: 9.39.5(jiti@2.7.0)(supports-color@11.0.0)
       eslint-utils: 3.0.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
@@ -13357,11 +13224,11 @@ snapshots:
       map-age-cleaner: 0.1.3
       mimic-fn: 3.1.0
 
-  memory-scroll@2.0.1(@babel/core@7.29.17(supports-color@11.0.0)):
+  memory-scroll@2.0.1(@babel/core@8.1.5):
     dependencies:
       '@embroider/addon-shim': 1.11.0
-      decorator-transforms: 2.4.0(@babel/core@7.29.17(supports-color@11.0.0))
-      ember-modifier: 4.3.0(@babel/core@7.29.17(supports-color@11.0.0))
+      decorator-transforms: 2.4.0(@babel/core@8.1.5)
+      ember-modifier: 4.3.0(@babel/core@8.1.5)
     transitivePeerDependencies:
       - '@babel/core'
 
@@ -14801,81 +14668,6 @@ snapshots:
       acorn: 8.19.0
       commander: 2.20.3
       source-map-support: 0.5.21
-
-  testem@3.21.5(@babel/core@7.29.17(supports-color@11.0.0))(ejs@3.1.10)(handlebars@4.7.10)(supports-color@11.0.0)(underscore@1.13.8):
-    dependencies:
-      '@xmldom/xmldom': 0.9.12
-      backbone: 1.6.1
-      charm: 1.0.2
-      chokidar: 5.0.0
-      commander: 14.0.3
-      compression: 1.8.2(supports-color@11.0.0)
-      consolidate: 1.0.4(@babel/core@7.29.17(supports-color@11.0.0))(ejs@3.1.10)(handlebars@4.7.10)(lodash@4.18.1)(mustache@4.2.0)(underscore@1.13.8)
-      execa: 9.6.1
-      express: 5.3.0(supports-color@11.0.0)
-      glob: 13.0.7
-      httpxy: 0.5.6
-      js-yaml: 5.5.0
-      lodash: 4.18.1
-      minimatch: 10.2.6
-      mustache: 4.2.0
-      proc-log: 6.1.0
-      rimraf: 6.1.4
-      socket.io: 4.8.4(supports-color@11.0.0)
-      spawn-args: 0.2.0
-      styled_string: 0.0.1
-      tap-parser: 18.3.4
-      toasted-notifier: 10.1.0
-    transitivePeerDependencies:
-      - '@babel/core'
-      - arc-templates
-      - atpl
-      - bracket-template
-      - bufferutil
-      - coffee-script
-      - dot
-      - dust
-      - dustjs-helpers
-      - dustjs-linkedin
-      - eco
-      - ect
-      - ejs
-      - haml-coffee
-      - hamlet
-      - hamljs
-      - handlebars
-      - hogan.js
-      - htmling
-      - jazz
-      - jqtpl
-      - just
-      - liquid-node
-      - liquor
-      - mote
-      - nunjucks
-      - plates
-      - pug
-      - qejs
-      - ractive
-      - react
-      - react-dom
-      - slm
-      - supports-color
-      - swig
-      - swig-templates
-      - teacup
-      - templayed
-      - then-pug
-      - tinyliquid
-      - toffee
-      - twig
-      - twing
-      - underscore
-      - utf-8-validate
-      - vash
-      - velocityjs
-      - walrus
-      - whiskers
 
   testem@3.21.5(@babel/core@8.1.5)(ejs@3.1.10)(handlebars@4.7.10)(supports-color@11.0.0)(underscore@1.13.8):
     dependencies:
