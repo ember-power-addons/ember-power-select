@@ -125,7 +125,7 @@
     "qunit": "^3.0.0",
     "qunit-dom": "^3.6.0",
     "release-plan": "^0.20.1",
-    "rollup": "^4.69.3",
+    "rollup": "^4.70.1",
     "rollup-plugin-sass": "^1.15.3",
     "rsvp": "^4.8.5",
     "sass": "^1.108.2",
